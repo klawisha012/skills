@@ -1,0 +1,5 @@
+interface:
+  display_name: "Setup Zwarder Skills"
+  short_description: "Configure a repo for zwarder skills"
+policy:
+  allow_implicit_invocation: false

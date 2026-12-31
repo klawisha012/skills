@@ -1,0 +1,5 @@
+interface:
+  display_name: "Zwarder Implement"
+  short_description: "Run all /zwarder-tickets in parallel and delete them when done"
+policy:
+  allow_implicit_invocation: false

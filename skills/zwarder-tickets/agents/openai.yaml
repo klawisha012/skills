@@ -1,0 +1,5 @@
+interface:
+  display_name: "Zwarder Tickets"
+  short_description: "Create an engineering spec and 100% parallel subagent tickets"
+policy:
+  allow_implicit_invocation: false
